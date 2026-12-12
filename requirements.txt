@@ -1,0 +1,28 @@
+streamlit
+python-dotenv
+
+# LangChain and Google Gemini
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+
+# RAG and vector storage
+faiss-cpu
+
+# Document processing
+pypdf
+python-docx
+
+# Data analysis and visualization
+pandas
+numpy
+matplotlib
+openpyxl
+
+# Image processing
+Pillow
+
+# PDF report generation
+reportlab
